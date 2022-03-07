@@ -3,6 +3,14 @@ Here is all of the source code for the frontend application used to power the Ho
 
 #### Table of Contents
 
-- [Installing Frontend App](Install-Front-End)
+- [Installing Frontend App](Install-Front-End)  
+- [Register](Register-FE)  
+- [Login](Login-FE)   
+- [Forget Password](Forget-Password-FE)   
+- [Error Page](Error-Page-FE)  
+- [Hospital Display](Hospital-Display-FE)  
+- [Home Page](Home-Page-FE)  
+- [User Page](User-Page-FE)
+
 
 
