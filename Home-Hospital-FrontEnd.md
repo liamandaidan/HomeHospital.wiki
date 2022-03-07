@@ -2,7 +2,11 @@
 Here is all of the source code for the frontend application used to power the HomeHospital application using React.
 
 ### Features  
-
+- Installation of how to use react tools when cloning repo  
+- User registration page and features
+- User login details and features
+- Forgot password and all pages linked to it
+- ...
 ### More Info
 
 - [Installing Frontend App](Install-Front-End)  
