@@ -15,7 +15,7 @@ Steps needed to create and install with react
 User registration page documentation
 - [Login](Login-FE)   
 User Login page documentation.
-- [Forget Password](Forget-Password-FE)   
+- [Forgot Password](Forget-Password-FE)   
 User forget password features + documentation.
 - [Error Page](Error-Page-FE)  
 - [Hospital Display](Hospital-Display-FE)  
