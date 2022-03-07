@@ -8,4 +8,6 @@ This is where developers of the project can find documentation for the tools per
 ### More Information
 
 * [MongoDB](MongoDB)  
-MongoDB and how to access web
+How to set up connection to existing database within mongo
+* [Postman](Postman)  
+How to access and use Postman in your project.
