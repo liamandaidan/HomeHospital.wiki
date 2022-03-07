@@ -15,7 +15,15 @@
 ###  FrontEnd:
 - **[Overview](Home-Hospital-FrontEnd)**
 - [Installation](Install-Front-End)
-- [ForgotPass](TEST)
+- [Installing Frontend App](Install-Front-End)  
+- [Register](Register-FE)  
+- [Login](Login-FE)   
+- [Forget Password](Forget-Password-FE)   
+- [Error Page](Error-Page-FE)  
+- [Hospital Display](Hospital-Display-FE)  
+- [Home Page](Home-Page-FE)  
+- [User Page](User-Page-FE)
+
 
 ###  Backend:
 - **[Overview](Home-Hospital-Backend)**
