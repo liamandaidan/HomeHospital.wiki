@@ -14,10 +14,12 @@
 - [Postman](Postman)
 ###  FrontEnd:
 - **[Overview](Home-Hospital-FrontEnd)**
+- [Installation](Install-Front-End)
 - [ForgotPass](TEST)
 
 ###  Backend:
 - **[Overview](Home-Hospital-Backend)**
+- [Installation](Install-Back-End)
 - [TEST](InstallationEN)
 
 
