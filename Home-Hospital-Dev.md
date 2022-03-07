@@ -7,5 +7,5 @@ This is where developers of the project can find documentation for the tools per
 
 ### More Information
 
-* [Installation](MongoDB)  
+* [MongoDB](MongoDB)  
 MongoDB and how to access web
