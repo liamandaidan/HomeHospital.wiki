@@ -18,7 +18,7 @@
 - [Installing Frontend App](Install-Front-End)  
 - [Register](Register-FE)  
 - [Login](Login-FE)   
-- [Forgot Password](Forgot-Password-FE)   
+- [Forgot Password](Forget-Password-FE)    
 - [Error Page](Error-Page-FE)  
 - [Hospital Display](Hospital-Display-FE)  
 - [Home Page](Home-Page-FE)  
