@@ -11,6 +11,7 @@ MONGO_URI= // connection string to connect to the MongoDB database
 ACCESSTOKEN_TEST_SECRET= // secret value needed to sign the access key
 REFRESHTOKEN_TEST_SECRET= // secret value needed to sign the access key
 ```
+Contact Liam/Benson for env regarding forgot password!
 Run the following commands to install and run the node dependencies
 ```
 npm install
